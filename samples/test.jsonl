@@ -1,0 +1,4 @@
+{"id":"te1","text":"Python  如何读取 JSON 文件？","source":"evaluation/questions.jsonl"}
+{"id":"te2","text":"如何使用 Python 进行列表排序？","source":"evaluation/python.jsonl"}
+{"id":"te3","text":"订单金额超过100元时免运费吗？","source":"evaluation/orders.jsonl"}
+{"id":"te4","text":"法国首都在哪里？","source":"evaluation/general.jsonl"}

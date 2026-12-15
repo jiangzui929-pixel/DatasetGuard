@@ -1,0 +1,55 @@
+{
+  "candidate_metrics": {
+    "tp": 2,
+    "fp": 1,
+    "fn": 0,
+    "tn": 9,
+    "precision": 0.6666666666666666,
+    "recall": 1.0,
+    "accuracy": 0.9166666666666666
+  },
+  "reviewed_metrics": {
+    "tp": 2,
+    "fp": 0,
+    "fn": 0,
+    "tn": 10,
+    "precision": 1.0,
+    "recall": 1.0,
+    "accuracy": 1.0
+  },
+  "matches": [
+    {
+      "train_id": "tr1",
+      "test_id": "te1",
+      "train_text": "Python 如何读取 JSON 文件？",
+      "test_text": "Python  如何读取 JSON 文件？",
+      "train_source": "training/questions.jsonl",
+      "test_source": "evaluation/questions.jsonl",
+      "score": 1.0,
+      "reason": "normalized exact",
+      "risk": false
+    },
+    {
+      "train_id": "tr2",
+      "test_id": "te2",
+      "train_text": "如何使用 Python 对列表进行排序？",
+      "test_text": "如何使用 Python 进行列表排序？",
+      "train_source": "training/python.jsonl",
+      "test_source": "evaluation/python.jsonl",
+      "score": 0.6964,
+      "reason": "character TF-IDF similarity",
+      "risk": false
+    },
+    {
+      "train_id": "tr3",
+      "test_id": "te3",
+      "train_text": "订单金额不超过100元时免运费吗？",
+      "test_text": "订单金额超过100元时免运费吗？",
+      "train_source": "training/orders.jsonl",
+      "test_source": "evaluation/orders.jsonl",
+      "score": 0.8666,
+      "reason": "critical token changed",
+      "risk": true
+    }
+  ]
+}
